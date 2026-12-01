@@ -51,6 +51,15 @@ make run-module MODULE=portfolio_ecl_ccf
 make check
 ```
 
+## Deploying to Render (Static Site)
+
+CardQuant runs Python inside the browser via Pyodide WebAssembly, so Render only needs to build the Vite frontend (do not use `pip install -r requirements.txt` as the Render build command):
+
+- **Blueprint**: Uses `render.yaml` automatically if connected as a Blueprint.
+- **Manual Static Site Settings**:
+  - **Build Command**: `npm install && npm run build`
+  - **Publish Directory**: `dist` (or `build`, mirrored automatically by `vite.config.ts`)
+
 ## Available Pipeline Modules (`src/`)
 
 | # | Module ID | Modeling Domain & Key Packages |
