@@ -1,0 +1,6 @@
+{
+  "name": "CardQuant — Credit Card Analytics & Risk Modeling Workbench",
+  "description": "Comprehensive credit card management, unit economics, lifecycle KPIs, regulated financial data science, and live executable Python modeling workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
