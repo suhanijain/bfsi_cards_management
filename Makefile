@@ -20,11 +20,12 @@ help:
 
 setup:
 	$(PYTHON) -m venv .venv
-	.venv/bin/$(PIP) install --upgrade pip
-	.venv/bin/$(PIP) install -r requirements.txt
+	.venv/bin/$(PIP) install --upgrade pip setuptools wheel
+	.venv/bin/$(PIP) install --prefer-binary -r requirements.txt
 
 install:
-	$(PIP) install -r requirements.txt
+	$(PIP) install --upgrade pip wheel
+	$(PIP) install --prefer-binary -r requirements.txt
 
 run:
 	$(PYTHON) main.py

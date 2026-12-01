@@ -21,12 +21,13 @@ Every pipeline module follows uniform production engineering conventions:
 ## Local Setup & Replication
 
 ```bash
-# 1. Create and activate virtual environment
+# 1. Create and activate virtual environment (Python 3.11 - 3.14)
 python3 -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
-# 2. Install pinned dependencies
-pip install -r requirements.txt
+# 2. Install binary-wheel-compatible dependencies (avoids gfortran source builds)
+pip install --upgrade pip wheel
+pip install --prefer-binary -r requirements.txt
 
 # 3. Run the top-level orchestrator (custom PipelineConfig, DataFrame ingestion, CreditScoreNet injection & scoring)
 python main.py

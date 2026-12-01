@@ -1,24 +1,25 @@
 # CardQuant Credit Card Lifecycle & Risk Modeling Suite
-# Pinned dependencies for reproducible local execution, experiment tracking,
-# static analysis (PyLint), formatting (Black), and unit testing (PyTest).
+# Compatible with Python 3.11 - 3.14 using prebuilt binary wheels
+# (avoids SciPy/NumPy source compilation requiring gfortran).
 
 # Data Engineering & EDA
-pandas==2.2.3
-scipy==1.14.1
-faker==30.8.2
+numpy>=2.2.0
+pandas>=2.3.3
+scipy>=1.15.0
+faker>=30.8.2
 
 # Classical ML, Calibration & Clustering
-scikit-learn==1.5.2
+scikit-learn>=1.6.0
 
 # Deep Learning & Sequence Transformers (Pure Tensor Operations)
-torch==2.5.1
-tabformer==0.1.0
+torch>=2.6.0
+transformers>=4.46.0
 
 # Experiment Tracking & Visualization
-mlflow==2.18.0
-matplotlib==3.9.2
+mlflow>=2.18.0
+matplotlib>=3.10.0
 
 # Code Quality, Formatting & Unit Testing
-pytest==8.3.4
-pylint==3.3.1
-black==24.10.0
+pytest>=8.3.4
+pylint>=3.3.1
+black>=24.10.0
